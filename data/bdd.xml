@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 1</point>
+        <id>d1</id>
+        <image>q1.jpg</image>
+        <contenu>Le réchauffement climatique est-il un phénomène qui a été observé au cours des 150 dernières années ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>oui</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 1</point>
+        <id>d2</id>
+        <image>q1.jpg</image>
+        <contenu>Le secteur des transports est-il l'un des plus grands émetteurs de gaz à effet de serre ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>oui</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 1</point>
+        <id>d3</id>
+        <image>q1.jpg</image>
+        <contenu>Les océans deviennent-ils plus chauds à cause du réchauffement climatique ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>oui</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 1</point>
+        <id>d4</id>
+        <image>q1.jpg</image>
+        <contenu>Le réchauffement climatique n'a-t-il pas d'impact sur la santé mentale des populations ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>non</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 1</point>
+        <id>d5</id>
+        <image>q1.jpg</image>
+        <contenu>Les glaciers des montagnes ne fondent-ils pas en raison de la hausse des températures ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>non</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 2</point>
+        <id>d6</id>
+        <image>q1.jpg</image>
+        <contenu>Le réchauffement climatique ne peut-il pas provoquer des pénuries alimentaires ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>non</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 2</point>
+        <id>d7</id>
+        <image>q1.jpg</image>
+        <contenu>La biodiversité est-elle directement liée à la résilience face au réchauffement climatique ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>oui</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 2</point>
+        <id>d8</id>
+        <image>q1.jpg</image>
+        <contenu>La capacité des sols à stocker le carbone est-elle importante pour lutter contre le réchauffement climatique ?</contenu>
+        <response1>oui</response1>
+        <response2>non</response2>
+        <bonne_reponse>oui</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 2</point>
+        <id>d9</id>
+        <image>q1.jpg</image>
+        <contenu>Qu’est-ce qui cause principalement le réchauffement climatique ?</contenu>
+        <response1> Les gaz à effet de serre produits par les activités humaines comme les transports, l'industrie et la déforestation.</response1>
+        <response2>Le cycle naturel de la Terre, qui se réchauffe et refroidit sans influence humaine</response2>
+        <bonne_reponse> Les gaz à effet de serre produits par les activités humaines comme les transports, l'industrie et la déforestation.</bonne_reponse>  
+    </question> 
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 2</point>
+        <id>d10</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est un effet du réchauffement climatique sur les océans ?</contenu>
+        <response1>Une augmentation du niveau de la mer qui peut inonder les zones côtières.</response1>
+        <response2> Une diminution du niveau de la mer car la glace se forme plus vite.</response2>
+        <bonne_reponse>Une augmentation du niveau de la mer qui peut inonder les zones côtières.</bonne_reponse>
+    </question> 
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 3</point>
+        <id>d11</id>
+        <image>q1.jpg</image>
+        <contenu>Quel gaz contribue le plus au réchauffement climatique ?</contenu>
+        <response1>L’oxygène, car c’est le gaz le plus présent dans l’air.</response1>
+        <response2> Le dioxyde de carbone (CO₂), produit par la combustion de charbon, pétrole et gaz.</response2>
+        <bonne_reponse>Le dioxyde de carbone (CO₂), produit par la combustion de charbon, pétrole et gaz</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 3</point>
+        <id>d12</id>
+        <image>q1.jpg</image>
+        <contenu>Pourquoi le réchauffement climatique est-il un danger pour la santé humaine ?</contenu>
+        <response1>Il augmente les risques de maladies liées à la chaleur et la pollution de l’air.</response1>
+        <response2> Il permet à plus de personnes de rester au chaud en hiver.</response2>
+        <bonne_reponse> Il augmente les risques de maladies liées à la chaleur et la pollution de l’air.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 3</point>
+        <id>d13</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est le principal responsable du réchauffement climatique ?</contenu>
+        <response1>Les gaz à effet de serre émis par les activités humaines.</response1>
+        <response2> Les cycles naturels de la Terre.</response2>
+        <bonne_reponse>Les gaz à effet de serre émis par les activités humaines</bonne_reponse>    
+    </question> 
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 3</point>
+        <id>d14</id>
+        <image>q1.jpg</image>
+        <contenu>Pourquoi la fonte des glaces en Arctique est-elle préoccupante ?</contenu>
+        <response1>Parce qu’elle provoque une hausse du niveau des mers et un dérèglement climatique global.</response1>
+        <response2> Parce que cela rend le climat plus chaud uniquement en Arctique.</response2>
+        <bonne_reponse>Parce qu’elle provoque une hausse du niveau des mers et un dérèglement climatique global.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 3</point>
+        <id>d15</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est l'impact du réchauffement climatique sur les forêts ?</contenu>
+        <response1> Il augmente le risque d’incendies de forêt et de sécheresse.</response1>
+        <response2>  Il rend les forêts plus vertes et fertiles grâce à la chaleur.</response2>
+        <bonne_reponse> Il augmente le risque d’incendies de forêt et de sécheresse.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d16</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle proportion de la population mondiale pourrait être exposée à des vagues de chaleur extrêmes d'ici 2050 ?</contenu>
+        <response1>Environ 10%</response1>
+        <response2> Environ 50%</response2>
+        <bonne_reponse> Environ 50%</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 4</point>
+        <id>d17</id>
+        <image>q1.jpg</image>
+        <contenu>Quel pourcentage des émissions mondiales de CO₂ provient des activités humaines ?</contenu>
+        <response1>Environ 76%</response1>
+        <response2> Environ 25%</response2>
+        <bonne_reponse> Environ 76%</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 4</point>
+        <id>d18</id>
+        <image>q1.jpg</image>
+        <contenu>Combien de degrés Celsius la température mondiale a-t-elle augmenté depuis la fin du XIXe siècle ?</contenu>
+        <response1>Environ 0,5 °C</response1>
+        <response2> Environ 1,2 °C</response2>
+        <bonne_reponse>Environ 1,2 °C</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d19</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle proportion des glaciers de montagne dans le monde pourrait disparaître d'ici 2100 si le réchauffement atteint 2 °C ?</contenu>
+        <response1>Environ 20%</response1>
+        <response2> Environ 70%</response2>
+        <bonne_reponse>Environ 70%</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle quantité de CO₂ est absorbée par les océans chaque année ?</contenu>
+        <response1>Environ 30% des émissions de CO₂ anthropiques</response1>
+        <response2> Environ 10% des émissions de CO₂ anthropiques</response2>
+        <bonne_reponse>Environ 30% des émissions de CO₂ anthropiques</bonne_reponse>    
+    </question>
+
+
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est le rôle du méthane (CH₄) dans le réchauffement climatique par rapport au dioxyde de carbone (CO₂) ?</contenu>
+        <response1>Le méthane est moins puissant que le CO₂ en termes d'effet de serre.</response1>
+        <response2> Le méthane est beaucoup plus puissant que le CO₂ à court terme en termes d'effet de serre, bien qu'il soit présent en moins grande quantité.</response2>
+        <bonne_reponse>Le méthane est beaucoup plus puissant que le CO₂ à court terme en termes d'effet de serre, bien qu'il soit présent en moins grande quantité.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est l'impact de la déforestation tropicale sur le réchauffement climatique ?</contenu>
+        <response1> La déforestation tropicale n'a aucun impact, car les forêts tropicales sont renouvelables rapidement.</response1>
+        <response2> La déforestation tropicale libère du CO₂ stocké dans les arbres et réduit la capacité des forêts à absorber du dioxyde de carbone.</response2>
+        <bonne_reponse>La déforestation tropicale libère du CO₂ stocké dans les arbres et réduit la capacité des forêts à absorber du dioxyde de carbone.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu> Quelle est la principale source de l'acidification des océans liée au réchauffement climatique ?</contenu>
+        <response1> La diminution de l'oxygène dans les océans.</response1>
+        <response2>L'absorption excessive de dioxyde de carbone (CO₂) par les océans, qui se transforme en acide carbonique.</response2>
+        <bonne_reponse>L'absorption excessive de dioxyde de carbone (CO₂) par les océans, qui se transforme en acide carbonique.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel phénomène climatique est associé à l'élévation du niveau de la mer causée par le réchauffement climatique ?</contenu>
+        <response1>La fonte des glaciers et l'expansion thermique des océans.</response1>
+        <response2>Le rétrécissement des banquises dans les régions polaires.</response2>
+        <bonne_reponse>La fonte des glaciers et l'expansion thermique des océans.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu> Le phénomène de "permafrost" joue un rôle clé dans l'accélération du réchauffement climatique. Que se passe-t-il lorsque le permafrost fond ?</contenu>
+        <response1>Le permafrost libère principalement de l'eau douce dans les océans.</response1>
+        <response2>  Le permafrost fond libère d'énormes quantités de méthane et de dioxyde de carbone stockés dans le sol, accentuant ainsi l'effet de serre.</response2>
+        <bonne_reponse> Le permafrost fond libère d'énormes quantités de méthane et de dioxyde de carbone stockés dans le sol, accentuant ainsi l'effet de serre.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle est la principale cause des vagues de chaleur prolongées liées au réchauffement climatique ?</contenu>
+        <response1> L'augmentation de la fréquence des anomalies climatiques comme les anticyclones persistants qui maintiennent des conditions chaudes sur de vastes régions.</response1>
+        <response2>Une diminution de l'humidité dans l'air.</response2>
+        <bonne_reponse>L'augmentation de la fréquence des anomalies climatiques comme les anticyclones persistants qui maintiennent des conditions chaudes sur de vastes régions.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est le rôle des océans dans le climat mondial et comment le réchauffement affecte-t-il ce rôle ?</contenu>
+        <response1> Les océans jouent un rôle clé en absorbant la chaleur, mais leur capacité à le faire est réduite à mesure qu'ils se réchauffent, ce qui amplifie les effets du réchauffement climatique.</response1>
+        <response2> Les océans ne jouent aucun rôle dans le climat global.</response2>
+        <bonne_reponse>Les océans jouent un rôle clé en absorbant la chaleur, mais leur capacité à le faire est réduite à mesure qu'ils se réchauffent, ce qui amplifie les effets du réchauffement climatique.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est le principal mécanisme de rétroaction positif associé au réchauffement climatique ?</contenu>
+        <response1> La fonte des glaces polaires qui réduit la réflectivité de la Terre, augmentant l'absorption de chaleur et accélérant le réchauffement.</response1>
+        <response2>  L'augmentation de la photosynthèse des plantes en réponse à des températures plus élevées.</response2>
+        <bonne_reponse> La fonte des glaces polaires qui réduit la réflectivité de la Terre, augmentant l'absorption de chaleur et accélérant le réchauffement.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est le rôle des aerosols (particules en suspension dans l'air) dans l'effet de serre ?</contenu>
+        <response1>  Les aerosols contribuent tous à réchauffer l'atmosphère.</response1>
+        <response2>  Les aerosols ont un effet refroidissant en réfléchissant la lumière du soleil, bien que certains types d'aerosols, comme ceux issus des incendies, puissent également augmenter l'effet de serre.</response2>
+        <bonne_reponse> Les aerosols ont un effet refroidissant en réfléchissant la lumière du soleil, bien que certains types d'aerosols, comme ceux issus des incendies, puissent également augmenter l'effet de serre.</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est l'effet des changements dans les courants océaniques sur le réchauffement climatique ?</contenu>
+        <response1>  Les courants océaniques n'ont aucun impact sur le réchauffement climatique.</response1>
+        <response2>  Les changements dans les courants océaniques peuvent modifier la répartition de la chaleur dans les océans, ce qui peut renforcer ou atténuer certains effets du réchauffement climatique, comme la montée du niveau de la mer.</response2>
+        <bonne_reponse> Les changements dans les courants océaniques peuvent modifier la répartition de la chaleur dans les océans, ce qui peut renforcer ou atténuer certains effets du réchauffement climatique, comme la montée du niveau de la mer.</bonne_reponse>    
+    </question>
+
+
+
+
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel gaz est principalement responsable du réchauffement climatique ?</contenu>
+        <response1>  L'oxygène</response1>
+        <response2>   Le dioxyde de carbone (CO₂)</response2>
+        <bonne_reponse> Le dioxyde de carbone (CO₂)</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel phénomène est causé par l'augmentation de la température de la Terre ?</contenu>
+        <response1>  Le réchauffement climatique</response1>
+        <response2>   La réduction de la biodiversité</response2>
+        <bonne_reponse>  Le réchauffement climatique</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle activité humaine contribue fortement au réchauffement climatique ?</contenu>
+        <response1> La combustion de combustibles fossiles</response1>
+        <response2>  Le recyclage des déchets</response2>
+        <bonne_reponse> La combustion de combustibles fossiles</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 2</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Qu'est-ce qui est principalement affecté par le réchauffement des océans ?</contenu>
+        <response1>  Les coraux et la vie marine</response1>
+        <response2>  La qualité de l'air</response2>
+        <bonne_reponse>  Les coraux et la vie marine</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu> Quelle est l'une des conséquences directes du réchauffement climatique ?</contenu>
+        <response1>   Des hivers plus froids</response1>
+        <response2>  Des vagues de chaleur plus fréquentes</response2>
+        <bonne_reponse>Des vagues de chaleur plus fréquentes</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu> Que peut-on faire pour réduire le réchauffement climatique ?</contenu>
+        <response1> Augmenter la consommation de charbon</response1>
+        <response2> Utiliser des énergies renouvelables</response2>
+        <bonne_reponse> Utiliser des énergies renouvelables</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 1</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est l'effet des gaz à effet de serre sur la Terre ?</contenu>
+        <response1>  Ils réchauffent la Terre en emprisonnant la chaleur</response1>
+        <response2>  Ils refroidissent la Terre</response2>
+        <bonne_reponse>  Ils réchauffent la Terre en emprisonnant la chaleur</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle action peut aider à lutter contre le réchauffement climatique ?</contenu>
+        <response1> Abattre plus d'arbres</response1>
+        <response2>  Planter des arbres</response2>
+        <bonne_reponse>  Planter des arbres</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 4</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quel est l'impact du réchauffement climatique sur les glaciers ?</contenu>
+        <response1>   Les glaciers fondent plus rapidement</response1>
+        <response2>  Les glaciers se forment plus rapidement</response2>
+        <bonne_reponse>  Les glaciers fondent plus rapidement</bonne_reponse>    
+    </question>
+    <question>
+        <niveau>niveau 3</niveau>
+        <point>point 4</point>
+        <id>d20</id>
+        <image>q1.jpg</image>
+        <contenu>Quelle source d'énergie est considérée comme propre et non polluante ?</contenu>
+        <response1>  Le pétrole</response1>
+        <response2>  L'énergie solaire</response2>
+        <bonne_reponse>  L'énergie solaire</bonne_reponse>    
+    </question>
+
+</data>
